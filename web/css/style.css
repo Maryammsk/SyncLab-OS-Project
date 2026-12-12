@@ -1,0 +1,1315 @@
+
+/* =========================================
+   SYNCLAB - WEBSITE STYLING
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0b1120;
+    color: #f1f5f9;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #111827;
+    border-right: 1px solid #263449;
+    padding: 30px 20px;
+    overflow-y: auto;
+}
+
+.sidebar h1 {
+    color: #38bdf8;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.sidebar p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 40px;
+}
+
+/* Navigation */
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav button {
+    background: transparent;
+    color: #cbd5e1;
+    border: 1px solid transparent;
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.sidebar nav button:hover {
+    background: #1e293b;
+    color: #38bdf8;
+    border-color: #334155;
+}
+
+.sidebar nav button:first-child {
+    background: #1e3a5f;
+    color: #38bdf8;
+}
+
+/* Main content */
+
+.main-content {
+    margin-left: 260px;
+    padding: 45px;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Module cards */
+
+.modules {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.module-card {
+    background: #162033;
+    border: 1px solid #2b3b52;
+    border-radius: 14px;
+    padding: 28px;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    transition: 0.25s;
+}
+
+.module-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.module-card h2 {
+    color: #f1f5f9;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.module-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    flex: 1;
+}
+
+.module-card button {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.module-card button:hover {
+    background: #2563eb;
+}
+
+/* Individual module colors */
+
+.module-card:nth-child(1) {
+    border-top: 3px solid #38bdf8;
+}
+
+.module-card:nth-child(2) {
+    border-top: 3px solid #a78bfa;
+}
+
+.module-card:nth-child(3) {
+    border-top: 3px solid #34d399;
+}
+
+.module-card:nth-child(4) {
+    border-top: 3px solid #fbbf24;
+}
+
+.module-card:nth-child(5) {
+    border-top: 3px solid #fb7185;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 25px;
+    }
+
+    .modules {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+/* =========================================
+   PRODUCER CONSUMER SIMULATION
+   ========================================= */
+
+/* Statistics */
+
+.pc-stats {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.pc-stat {
+    background: #162033;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+}
+
+.pc-stat p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.pc-stat h2 {
+    color: #38bdf8;
+    font-size: 32px;
+}
+
+/* Main simulation workspace */
+
+.pc-workspace {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+}
+
+.pc-workspace h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* Producer and consumer layout */
+
+.pc-process-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.pc-process {
+    width: 230px;
+    padding: 25px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.pc-process:hover {
+    transform: translateY(-4px);
+}
+
+.pc-process.producer {
+    background: #102f40;
+    border: 2px solid #38bdf8;
+}
+
+.pc-process.consumer {
+    background: #252047;
+    border: 2px solid #a78bfa;
+}
+
+.pc-icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.pc-process h3 {
+    margin-bottom: 12px;
+}
+
+.pc-process p {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-bottom: 18px;
+    min-height: 32px;
+}
+
+/* Process buttons */
+
+.pc-process button {
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.producer button {
+    background: #0284c7;
+    color: white;
+}
+
+.producer button:hover {
+    background: #0ea5e9;
+}
+
+.consumer button {
+    background: #7c3aed;
+    color: white;
+}
+
+.consumer button:hover {
+    background: #8b5cf6;
+}
+
+.pc-process button:active {
+    transform: scale(0.95);
+}
+
+/* Direction arrows */
+
+.pc-arrow {
+    font-size: 40px;
+    color: #38bdf8;
+    margin: 12px 0;
+    animation: pcArrow 1.5s infinite;
+}
+
+@keyframes pcArrow {
+    0%, 100% {
+        transform: translateY(0);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: translateY(5px);
+        opacity: 1;
+    }
+}
+
+/* Shared buffer */
+
+.pc-buffer {
+    background: #1e293b;
+    border: 2px solid #64748b;
+    border-radius: 14px;
+    padding: 25px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.pc-buffer h2 {
+    margin-bottom: 8px;
+}
+
+.pc-buffer p {
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+/* Buffer slots */
+
+.pc-slots {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.pc-slot {
+    min-height: 125px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.pc-slot small {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.pc-slot strong {
+    font-size: 18px;
+}
+
+.pc-slot.empty {
+    background: #0f172a;
+    border: 2px dashed #475569;
+    color: #64748b;
+}
+
+.pc-slot.occupied {
+    background: #064e3b;
+    border: 2px solid #34d399;
+    color: #a7f3d0;
+    box-shadow: 0 0 15px rgba(52, 211, 153, 0.2);
+}
+
+.pc-slot.occupied strong::before {
+    content: "📦 ";
+}
+
+.pc-slot span {
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 16px;
+}
+
+/* Reset button */
+
+.pc-controls {
+    display: flex;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.pc-controls button {
+    background: #334155;
+    border: 1px solid #64748b;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.pc-controls button:hover {
+    background: #475569;
+}
+
+/* Execution log */
+
+.pc-log-container {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.pc-log-container h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.pc-log {
+    background: #070d17;
+    border-radius: 8px;
+    padding: 20px;
+    height: 230px;
+    overflow-y: auto;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    color: #86efac;
+    line-height: 1.8;
+}
+
+.pc-log div {
+    padding: 6px 0;
+    border-bottom: 1px solid #1e293b;
+}
+
+/* Responsive simulation */
+
+@media (max-width: 768px) {
+    .pc-slots {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pc-process {
+        width: 100%;
+    }
+
+    .pc-workspace {
+        padding: 15px;
+    }
+}
+
+/* =========================================
+   PRODUCER CONSUMER - ADVANCED ANIMATIONS
+   ========================================= */
+
+/* Moving item */
+
+.pc-moving-item {
+    position: fixed;
+    z-index: 9999;
+    pointer-events: none;
+    background: #0369a1;
+    color: white;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+    white-space: nowrap;
+}
+
+/* Running process */
+
+.pc-process.running {
+    border-color: #22c55e;
+    box-shadow: 0 0 25px rgba(34, 197, 94, 0.4);
+    animation: processRunning 0.8s infinite alternate;
+}
+
+@keyframes processRunning {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.03);
+    }
+}
+
+/* Blocked process */
+
+.pc-process.blocked {
+    background: #450a0a;
+    border-color: #ef4444;
+    box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
+}
+
+.pc-process.blocked p {
+    color: #fca5a5;
+}
+
+/* Locked mutex */
+
+.pc-stat.locked {
+    background: #450a0a;
+    border-color: #ef4444;
+}
+
+.pc-stat.locked h2 {
+    color: #f87171;
+}
+
+/* Disabled operation buttons */
+
+.pc-process button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Newly inserted item */
+
+.pc-slot.highlight {
+    animation: slotHighlight 0.6s ease;
+}
+
+@keyframes slotHighlight {
+    0% {
+        transform: scale(0.9);
+    }
+
+    50% {
+        transform: scale(1.08);
+        box-shadow: 0 0 30px #34d399;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Automatic execution controls */
+
+.pc-controls {
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.pc-controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pc-controls label {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.pc-controls select {
+    background: #1e293b;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* =========================================
+   SYNCHRONIZATION COMPARISON
+   ========================================= */
+
+.cmp-mode {
+    padding: 16px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.cmp-mode.safe {
+    background: #064e3b;
+    border: 1px solid #34d399;
+    color: #a7f3d0;
+}
+
+.cmp-mode.unsafe {
+    background: #450a0a;
+    border: 1px solid #ef4444;
+    color: #fca5a5;
+}
+
+/* Selected mode buttons */
+
+.pc-controls button.cmp-selected-safe {
+    background: #047857;
+    border-color: #34d399;
+    color: white;
+}
+
+.pc-controls button.cmp-selected-unsafe {
+    background: #b91c1c;
+    border-color: #ef4444;
+    color: white;
+}
+
+/* Mutex visualization */
+
+.cmp-mutex-box {
+    background: #064e3b;
+    border: 2px solid #34d399;
+    color: #a7f3d0;
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 450px;
+    margin: 10px auto;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cmp-mutex-box.locked {
+    background: #422006;
+    border-color: #f59e0b;
+    color: #fde68a;
+    box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.cmp-mutex-box.unsafe {
+    background: #450a0a;
+    border-color: #ef4444;
+    color: #fca5a5;
+}
+
+/* Overwritten buffer slot */
+
+.pc-slot.cmp-overwritten {
+    background: #450a0a;
+    border: 2px solid #ef4444;
+    color: #fca5a5;
+    animation: overwriteWarning 1s infinite alternate;
+}
+
+.pc-slot.cmp-overwritten::after {
+    content: "ITEM A LOST";
+    color: #f87171;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+@keyframes overwriteWarning {
+    from {
+        box-shadow: 0 0 5px rgba(239, 68, 68, 0.2);
+    }
+
+    to {
+        box-shadow: 0 0 25px rgba(239, 68, 68, 0.6);
+    }
+}
+
+/* Comparison results */
+
+.cmp-result {
+    margin-top: 30px;
+    padding: 25px;
+    background: #1e293b;
+    border: 1px solid #475569;
+    border-radius: 12px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.cmp-result h2 {
+    margin-bottom: 15px;
+}
+
+.cmp-result.success {
+    background: #064e3b;
+    border: 2px solid #34d399;
+    color: #a7f3d0;
+}
+
+.cmp-result.failure {
+    background: #450a0a;
+    border: 2px solid #ef4444;
+    color: #fca5a5;
+}
+
+/* Comparison launch button */
+
+.pc-controls button.pc-comparison-btn {
+    background: #1d4ed8;
+    border: 1px solid #60a5fa;
+    color: white;
+    font-weight: bold;
+}
+
+.pc-controls button.pc-comparison-btn:hover {
+    background: #2563eb;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+/* =========================================
+   DINING PHILOSOPHERS SIMULATION
+   ========================================= */
+
+/* Main workspace */
+
+.dp-workspace {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.dp-workspace > h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.dp-subtitle {
+    color: #94a3b8;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Circular simulation area */
+
+.dp-scene {
+    position: relative;
+    width: 100%;
+    max-width: 650px;
+    aspect-ratio: 1 / 1;
+    margin: 20px auto;
+    isolation: isolate;
+}
+
+/* Dining table */
+
+.dp-table {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 62%;
+    height: 62%;
+
+    border-radius: 50%;
+    border: 5px solid #64748b;
+
+    background: radial-gradient(
+        circle,
+        #334155,
+        #1e293b 60%,
+        #0f172a
+    );
+
+    box-shadow:
+        0 0 35px rgba(0, 0, 0, 0.5),
+        inset 0 0 25px rgba(0, 0, 0, 0.4);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 1;
+}
+
+.dp-table h2 {
+    color: #e2e8f0;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.dp-table p {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* =========================================
+   PHILOSOPHERS
+   ========================================= */
+
+.dp-philosopher {
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+    width: 16%;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+    border: 3px solid #38bdf8;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: #102f40;
+
+    z-index: 5;
+    transition: background 0.3s,
+                border-color 0.3s,
+                box-shadow 0.3s;
+}
+
+.dp-person-icon {
+    font-size: clamp(20px, 3vw, 32px);
+    margin-bottom: 4px;
+}
+
+.dp-philosopher strong {
+    color: white;
+    font-size: 15px;
+}
+
+.dp-philosopher small {
+    color: #cbd5e1;
+    font-size: 10px;
+    margin-top: 4px;
+}
+
+/* Thinking state */
+
+.dp-philosopher.thinking {
+    background: #102f40;
+    border-color: #38bdf8;
+
+    box-shadow:
+        0 0 15px rgba(56, 189, 248, 0.2);
+}
+
+.dp-philosopher.thinking small {
+    color: #7dd3fc;
+}
+
+/* Hungry state */
+
+.dp-philosopher.hungry {
+    background: #422006;
+    border-color: #f59e0b;
+
+    box-shadow:
+        0 0 20px rgba(245, 158, 11, 0.3);
+}
+
+.dp-philosopher.hungry small {
+    color: #fde68a;
+}
+
+/* Eating state */
+
+.dp-philosopher.eating {
+    background: #064e3b;
+    border-color: #34d399;
+
+    animation: dpEating 1s infinite alternate;
+}
+
+.dp-philosopher.eating small {
+    color: #a7f3d0;
+}
+
+@keyframes dpEating {
+    from {
+        box-shadow:
+            0 0 10px rgba(52, 211, 153, 0.3);
+    }
+
+    to {
+        box-shadow:
+            0 0 30px rgba(52, 211, 153, 0.7);
+    }
+}
+
+/* Blocked state */
+
+.dp-philosopher.blocked {
+    background: #450a0a;
+    border-color: #ef4444;
+
+    animation: dpBlocked 1s infinite alternate;
+}
+
+.dp-philosopher.blocked small {
+    color: #fca5a5;
+}
+
+@keyframes dpBlocked {
+    from {
+        box-shadow:
+            0 0 5px rgba(239, 68, 68, 0.2);
+    }
+
+    to {
+        box-shadow:
+            0 0 25px rgba(239, 68, 68, 0.6);
+    }
+}
+
+/* Completed state */
+
+.dp-philosopher.completed {
+    background: #312e81;
+    border-color: #a78bfa;
+}
+
+.dp-philosopher.completed small {
+    color: #ddd6fe;
+}
+
+/* =========================================
+   PLATES
+   ========================================= */
+
+.dp-plate {
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+    width: 10%;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 50%;
+    border: 4px solid #94a3b8;
+
+    background: #e2e8f0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: clamp(18px, 3vw, 30px);
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.4);
+
+    z-index: 2;
+}
+
+.dp-plate.eating {
+    border-color: #34d399;
+
+    box-shadow:
+        0 0 20px rgba(52, 211, 153, 0.6);
+}
+
+/* =========================================
+   CHOPSTICKS
+   ========================================= */
+
+.dp-chopstick {
+    position: absolute;
+    transform: translate(-50%, -50%);
+
+    width: 45px;
+    height: 75px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 4;
+
+    transition:
+        left 0.6s ease,
+        top 0.6s ease;
+}
+
+.dp-stick-body {
+    width: 8px;
+    height: 48px;
+
+    border-radius: 5px;
+
+    background: linear-gradient(
+        to bottom,
+        #f5deb3,
+        #d4a373,
+        #a16207
+    );
+
+    border: 1px solid #e7bc85;
+
+    box-shadow:
+        0 2px 5px rgba(0, 0, 0, 0.4);
+
+    transition:
+        background 0.3s,
+        box-shadow 0.3s,
+        transform 0.6s;
+}
+
+.dp-chopstick span {
+    color: #cbd5e1;
+    font-size: 11px;
+    font-weight: bold;
+    margin-top: 6px;
+}
+
+/* Acquired chopstick */
+
+.dp-chopstick.held .dp-stick-body {
+    background: #34d399;
+    border-color: #86efac;
+
+    box-shadow:
+        0 0 15px rgba(52, 211, 153, 0.7);
+}
+
+.dp-chopstick.held span {
+    color: #86efac;
+}
+
+/* Chopstick involved in deadlock */
+
+.dp-chopstick.deadlocked .dp-stick-body {
+    background: #ef4444;
+    border-color: #fca5a5;
+
+    box-shadow:
+        0 0 15px rgba(239, 68, 68, 0.7);
+}
+
+.dp-chopstick.deadlocked span {
+    color: #fca5a5;
+}
+
+/* =========================================
+   STATE LEGEND
+   ========================================= */
+
+.dp-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding: 20px;
+    margin-top: 15px;
+
+    border-top: 1px solid #334155;
+}
+
+.dp-legend span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.dp-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.dp-dot.thinking {
+    background: #38bdf8;
+}
+
+.dp-dot.hungry {
+    background: #f59e0b;
+}
+
+.dp-dot.eating {
+    background: #34d399;
+}
+
+.dp-dot.blocked {
+    background: #ef4444;
+}
+
+/* =========================================
+   RESOURCE STATUS PANELS
+   ========================================= */
+
+.dp-resource-panel {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 14px;
+
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.dp-resource-panel h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.dp-resources {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(130px, 1fr));
+
+    gap: 15px;
+}
+
+.dp-resource {
+    padding: 20px 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.dp-resource strong {
+    font-size: 14px;
+}
+
+.dp-resource p {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Available resource */
+
+.dp-resource.free {
+    background: #064e3b;
+    border: 1px solid #34d399;
+    color: #a7f3d0;
+}
+
+/* Occupied resource */
+
+.dp-resource.occupied {
+    background: #422006;
+    border: 1px solid #f59e0b;
+    color: #fde68a;
+}
+
+/* Deadlocked resource */
+
+.dp-resource.deadlocked {
+    background: #450a0a;
+    border: 1px solid #ef4444;
+    color: #fca5a5;
+}
+
+/* =========================================
+   PHILOSOPHER STATUS CARDS
+   ========================================= */
+
+.dp-status-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(170px, 1fr));
+
+    gap: 15px;
+}
+
+.dp-status-card {
+    background: #162033;
+    border: 1px solid #334155;
+
+    border-radius: 10px;
+    padding: 20px;
+
+    transition: 0.3s;
+}
+
+.dp-status-card h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.dp-status-card p {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.dp-status-card.thinking {
+    border-color: #38bdf8;
+}
+
+.dp-status-card.hungry {
+    border-color: #f59e0b;
+    background: #30200d;
+}
+
+.dp-status-card.eating {
+    border-color: #34d399;
+    background: #063b2e;
+}
+
+.dp-status-card.blocked {
+    border-color: #ef4444;
+    background: #450a0a;
+}
+
+.dp-status-card.completed {
+    border-color: #a78bfa;
+    background: #252047;
+}
+
+/* =========================================
+   DEADLOCK TABLE WARNING
+   ========================================= */
+
+.dp-table.deadlocked {
+    border-color: #ef4444;
+
+    background: radial-gradient(
+        circle,
+        #450a0a,
+        #1e293b
+    );
+
+    animation: dpBlocked 1s infinite alternate;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .dp-workspace {
+        padding: 15px;
+    }
+
+    .dp-table h2 {
+        font-size: 14px;
+    }
+
+    .dp-table p {
+        font-size: 9px;
+    }
+
+    .dp-philosopher {
+        border-width: 2px;
+    }
+
+    .dp-philosopher strong {
+        font-size: 11px;
+    }
+
+    .dp-philosopher small {
+        font-size: 8px;
+    }
+
+    .dp-person-icon {
+        font-size: 18px;
+        margin-bottom: 0;
+    }
+
+    .dp-stick-body {
+        width: 5px;
+        height: 30px;
+    }
+
+    .dp-chopstick span {
+        font-size: 9px;
+    }
+
+    .dp-plate {
+        border-width: 2px;
+    }
+
+    .dp-legend {
+        gap: 12px;
+    }
+
+    .dp-resource-panel {
+        padding: 15px;
+    }
+}

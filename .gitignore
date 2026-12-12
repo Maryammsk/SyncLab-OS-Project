@@ -1,0 +1,47 @@
+# ==========================================
+# SyncLab - Git Ignore Configuration
+# ==========================================
+
+# C++ compiled files
+bin/
+build/
+*.exe
+*.o
+*.obj
+*.dll
+*.out
+
+# Development backups
+backups/
+*.bak
+*.backup
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

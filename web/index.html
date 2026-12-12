@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        SyncLab - OS Synchronization Visualizer
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         SIDEBAR NAVIGATION
+         ========================================= -->
+
+    <aside class="sidebar">
+
+        <h1>SyncLab</h1>
+
+        <p>OS Synchronization Visualizer</p>
+
+        <nav>
+
+            <button>Dashboard</button>
+
+            <button>Producer - Consumer</button>
+
+            <button>Dining Philosophers</button>
+
+            <button>Readers - Writers</button>
+
+            <button>Critical Section</button>
+
+            <button>Deadlock Analysis</button>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+         ========================================= -->
+
+    <main class="main-content">
+
+        <header>
+
+            <h1>Welcome to SyncLab</h1>
+
+            <p>
+                Interactive Operating System
+                Synchronization Laboratory
+            </p>
+
+        </header>
+
+
+        <!-- =====================================
+             DASHBOARD MODULES
+             ===================================== -->
+
+        <section class="modules">
+
+
+            <!-- PRODUCER CONSUMER -->
+
+            <div class="module-card">
+
+                <h2>Producer - Consumer</h2>
+
+                <p>
+                    Visualize bounded buffers,
+                    producers, consumers and
+                    semaphores.
+                </p>
+
+                <button>
+                    Launch Simulation
+                </button>
+
+            </div>
+
+
+            <!-- DINING PHILOSOPHERS -->
+
+            <div class="module-card">
+
+                <h2>Dining Philosophers</h2>
+
+                <p>
+                    Visualize philosophers,
+                    chopsticks, deadlocks and
+                    circular wait prevention.
+                </p>
+
+                <button>
+                    Launch Simulation
+                </button>
+
+            </div>
+
+
+            <!-- READERS WRITERS -->
+
+            <div class="module-card">
+
+                <h2>Readers - Writers</h2>
+
+                <p>
+                    Understand shared resources
+                    and concurrent read and
+                    write operations.
+                </p>
+
+                <button>
+                    Launch Simulation
+                </button>
+
+            </div>
+
+
+            <!-- CRITICAL SECTION -->
+
+            <div class="module-card">
+
+                <h2>Critical Section</h2>
+
+                <p>
+                    Explore mutex locks,
+                    semaphores and race
+                    conditions.
+                </p>
+
+                <button>
+                    Launch Simulation
+                </button>
+
+            </div>
+
+
+            <!-- DEADLOCK ANALYSIS -->
+
+            <div class="module-card">
+
+                <h2>Deadlock Analysis</h2>
+
+                <p>
+                    Understand resource allocation
+                    and circular dependencies.
+                </p>
+
+                <button>
+                    Launch Simulation
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         EDUCATIONAL SIMULATION MODULES
+         ========================================= -->
+
+    <script
+        src="js/producer_consumer.js">
+    </script>
+
+    <script
+        src="js/pc_comparison.js">
+    </script>
+
+    <script
+        src="js/dining_philosophers.js">
+    </script>
+
+    <script
+        src="js/readers_writers.js">
+    </script>
+
+    <script
+        src="js/critical_section.js">
+    </script>
+
+    <script
+        src="js/deadlock.js">
+    </script>
+
+
+    <!-- =========================================
+         ACTUAL C++ EVENT PARSER
+         ========================================= -->
+
+    <script
+        src="js/event_parser.js">
+    </script>
+
+
+    <!-- =========================================
+         ACTUAL PRODUCER CONSUMER REPLAY
+         ========================================= -->
+
+    <script
+        src="js/pc_replay.js">
+    </script>
+
+
+    <!-- =========================================
+         FLASK BACKEND INTEGRATION
+         ========================================= -->
+
+    <script
+        src="js/backend.js">
+    </script>
+
+
+    <!-- =========================================
+         MAIN APPLICATION CONTROLLER
+         ========================================= -->
+
+    <script
+        src="js/app.js">
+    </script>
+
+</body>
+
+</html>
